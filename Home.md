@@ -1,4 +1,6 @@
-Welcome to the Web_broswer wiki!
+**Welcome to the Web_broswer wiki!**
 
-Home of the coding blocks  
+
+Home of the coding blocks 
+ 
 
